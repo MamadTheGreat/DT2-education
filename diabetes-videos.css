@@ -33,3 +33,38 @@
   .video-content p{font-size:13px}
   .watch-link{font-size:14px}
 }
+
+/* Mobile-first reading layout: keep one complete video card per row on phones
+   and narrow tablets, with generous type and touch targets. */
+@media (max-width: 800px){
+  html,body{overflow-x:hidden}
+  .site-header{padding:10px 16px}
+  #app{max-width:680px;padding:28px 16px 32px}
+  .intro h1{font-size:clamp(27px,7vw,38px);line-height:1.5}
+  .intro p{font-size:15px;line-height:2}
+  .welcome-card{margin-bottom:24px;padding:20px}
+  .welcome-card h2{font-size:20px}
+  .welcome-card p{font-size:14px;line-height:1.9}
+  .video-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  .video-card{min-width:0}
+  .video-cover{height:clamp(190px,48vw,280px)}
+  .video-content{padding:20px}
+  .video-content h2{font-size:18px;line-height:1.9}
+  .video-content p{font-size:14px;line-height:1.9}
+  .watch-link{font-size:15px;min-height:48px}
+  .detail-header h1{font-size:clamp(25px,7vw,36px);line-height:1.6}
+  .detail-header p,.info-card p{font-size:14px;line-height:2}
+  .detail-grid{grid-template-columns:1fr;gap:18px}
+  .info-card{padding:20px}
+  .next-card strong{font-size:14px}
+  .site-footer{font-size:12px;line-height:1.9;padding:20px 16px}
+}
+@media (max-width:420px){
+  .site-header{padding:9px 12px}
+  #app{padding:24px 12px 28px}
+  .hospital-logo{height:44px!important;width:44px!important}
+  .brand{gap:8px}
+  .brand-copy .hospital-name{font-size:14px}
+  .brand-copy span{font-size:9px}
+  .video-cover{height:190px}
+}
